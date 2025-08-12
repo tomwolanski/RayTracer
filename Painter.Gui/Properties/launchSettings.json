@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Painter.Gui": {
+      "commandName": "Project",
+      "commandLineArgs": "scene_0"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp2.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Painter.Akka.Actors\Painter.Akka.Actors.csproj" />
+    <ProjectReference Include="..\Painter.Akka.Messages\Painter.Akka.Messages.csproj" />
+    <ProjectReference Include="..\Painter.Objects\Painter.Objects.csproj" />
+    <ProjectReference Include="..\RayTracer\RayTracer.fsproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CoreCompat.System.Drawing.v2" Version="5.2.0-preview1-r131" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Collections.Immutable" Version="1.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Painter.Objects\Painter.Objects.csproj">
+      <Project>{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}</Project>
+      <Name>Painter.Objects</Name>
+    </ProjectReference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,56 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{Binding SceneName}">
+    
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+    
+        <Border Grid.Column="0" Background="Pink">
+            <Image  Source="{Binding Image}" Margin="15" />
+        </Border>
+        
+        <StackPanel Grid.Column="1">
+            
+            <Expander Header="Scene" IsExpanded="true" BorderBrush="Black" BorderThickness="1">
+                <StackPanel Spacing="5">
+
+                    <Button 
+                        Command="{Binding ResetCommand, Mode=OneWay}" 
+                        Content="Reset" />
+
+                    <Button 
+                        Command="{Binding ResetToDefaultCommand, Mode=OneWay}" 
+                        Content="Reset to default" />
+                    
+                    <Button 
+                        Command="{Binding AddSphereCommand, Mode=OneWay}" 
+                        Content="Add Sphere"/>
+
+                    <Button 
+                        Command="{Binding SetCameraCommand, Mode=OneWay}" 
+                        Content="Set Camera"/>
+
+                </StackPanel>
+                
+            </Expander>
+
+            <Expander Header="Render" IsExpanded="true" BorderBrush="Black" BorderThickness="1">
+                <StackPanel Spacing="5">
+
+                    <DropDown 
+                        Items="{Binding AvaliableReflectionCount, Mode=OneWay}" 
+                        SelectedItem="{Binding SelectedReflectionCount}"/>
+
+                    <Button 
+                        Command="{Binding RenderCommand, Mode=OneWay}" 
+                        Content="Render"/>
+                </StackPanel>
+            </Expander>
+        </StackPanel>
+        
+    </Grid>
+    
+</Window>

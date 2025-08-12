@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.421
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{6EC3EE1D-3C4E-46DD-8F32-0CC8E7565705}") = "RayTracer", "RayTracer\RayTracer.fsproj", "{FF7CA68C-DD64-4169-B56F-3EDF0DC2E2A5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Painter.Akka.Messages", "Painter.Akka.Messages\Painter.Akka.Messages.csproj", "{60359078-D366-464E-AEF4-1325EA3284B6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Painter.Akka.Actors", "Painter.Akka.Actors\Painter.Akka.Actors.csproj", "{B9A8ADAA-0F27-47BD-93C0-1C3B8A1C580F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Painter.Objects", "Painter.Objects\Painter.Objects.csproj", "{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Painter.Gui", "Painter.Gui\Painter.Gui.csproj", "{483CB250-91F6-480D-8BAB-5B5D63CB1370}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Painter.Worker", "Painter.Worker\Painter.Worker.csproj", "{C0D8F34D-7A01-4435-B3BB-83AE32F55899}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6DD44B34-D85F-4FAE-AE93-B6AED43C756F}"
+	ProjectSection(SolutionItems) = preProject
+		start_event_store.bat = start_event_store.bat
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF7CA68C-DD64-4169-B56F-3EDF0DC2E2A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF7CA68C-DD64-4169-B56F-3EDF0DC2E2A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF7CA68C-DD64-4169-B56F-3EDF0DC2E2A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF7CA68C-DD64-4169-B56F-3EDF0DC2E2A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60359078-D366-464E-AEF4-1325EA3284B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60359078-D366-464E-AEF4-1325EA3284B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60359078-D366-464E-AEF4-1325EA3284B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60359078-D366-464E-AEF4-1325EA3284B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9A8ADAA-0F27-47BD-93C0-1C3B8A1C580F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9A8ADAA-0F27-47BD-93C0-1C3B8A1C580F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9A8ADAA-0F27-47BD-93C0-1C3B8A1C580F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9A8ADAA-0F27-47BD-93C0-1C3B8A1C580F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B22AAD7-E3DD-4D76-8A5B-A9E2C4BDDD92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{483CB250-91F6-480D-8BAB-5B5D63CB1370}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{483CB250-91F6-480D-8BAB-5B5D63CB1370}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{483CB250-91F6-480D-8BAB-5B5D63CB1370}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{483CB250-91F6-480D-8BAB-5B5D63CB1370}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0D8F34D-7A01-4435-B3BB-83AE32F55899}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0D8F34D-7A01-4435-B3BB-83AE32F55899}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0D8F34D-7A01-4435-B3BB-83AE32F55899}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0D8F34D-7A01-4435-B3BB-83AE32F55899}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EDC9B50D-8BCC-4D0C-A0A3-14E5357DB659}
+	EndGlobalSection
+EndGlobal

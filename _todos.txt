@@ -1,0 +1,82 @@
+
+//router
+.WithRouter(FromConfig.Instance);
+
+//supervisor
+protected override SupervisorStrategy SupervisorStrategy()
+{
+    return new OneForOneStrategy(_ => Directive.Restart);
+}
+
+//throw
+private static Random _rnd = new Random();
+if (_rnd.NextDouble() < 0.1)
+{
+    Console.WriteLine("   !!!   THROWING EXCEPTION   !!!");
+    throw new NotSupportedException();
+}
+
+//restart
+override protected void PreRestart(Exception reason, object message)
+{
+    base.PreRestart(reason, message);
+
+    if (message is RenderSceneMessage)
+    {
+        //Self.Tell(message, Sender);
+        //Context.Parent.Tell(message, Sender);
+        Context.System.Scheduler.ScheduleTellOnce(TimeSpan.FromSeconds(5), Context.Parent, message, Sender);
+    }
+}
+
+http://localhost:2113/web/index.html#/dashboard
+http://localhost:2113/web/index.html#/streams/demo_scene_0
+
+
+akka {
+
+    actor {
+        provider = remote
+        deployment {
+            
+            /renderer {
+                dispatcher {
+                    type = PinnedDispatcher
+                    #throughput = 100
+                }
+                # remote = "akka.tcp://painterSystem@localhost:8090"
+            }
+            
+            /renderer/rayTracer {
+                #router = random-pool
+                #router = round-robin-pool
+                #nr-of-instances = 10
+                # resizer {
+                #     enabled = on
+                #     lower-bound = 1
+                #     upper-bound = 10
+                #     messages-per-resize = 1
+                # }
+                remote = "akka.tcp://painterSystem@localhost:8090"
+            }
+        }
+    }
+    
+    remote {
+        dot-netty.tcp {
+            port = 0
+            hostname = localhost    
+        }
+    }
+    
+    persistence {
+        journal {
+            plugin = "akka.persistence.journal.eventstore"
+            eventstore {
+                class = "Akka.Persistence.EventStore.Journal.EventStoreJournal, Akka.Persistence.EventStore"
+                connection-string = "ConnectTo=tcp://akka:akkapass@localhost:1113; HeartBeatTimeout=500"
+                connection-name = "Akka"
+            }
+        }
+    }
+}
